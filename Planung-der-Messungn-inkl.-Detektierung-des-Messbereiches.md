@@ -1,7 +1,12 @@
 **Zu den Messungen**
 * Zunächst alle Messungen, als statische Messungen (Fräsmotor dreht nicht)
 * Anschließend dynamische Messungen (Fräsmotor dreht) in festgestelltem Messbereich.
-> Fragen, wie hoch die mindestdrehzahl bei _"normalem"_ Bremsvorgang ist. Als Richtwert für Mindestdrehzahl des Fräsmotors. Bei Messungen von dieser Mindestdrehzahl in 500er Schritten auf 6000 min^-1 gehen. Wenn das zeitlich zu aufwendig ist, in 1000er Schritten.
+> Fragen, wie hoch die mindestdrehzahl bei _"normalem"_ Bremsvorgang ist. Als Richtwert für Mindestdrehzahl des Fräsmotors. Bei Messungen von dieser Mindestdrehzahl in 500er Schritten auf 6000 min^-1 gehen (Maximaldrehzahl des Aktuators). Wenn das zeitlich zu aufwendig ist, in 1000er Schritten. **WICHTIG: Jeweils Messungen der Positionsabweichungen mit den verschieden Drehzahlen direkt abarbeiten, also zuerst xy-Ebene mit allen Drehzahlen, dann z-Richtung, dann Anstellbereich. Das ganze, um nicht unnötig Zeit zu verlieren.**
+* Zunächst Messungen mit Abweichungen in **einer** Richtung. 
+> Messungen mit Abweichungen in zwei Richtungen wird wahrscheinlich den Zeitrahmen sprengen. 
+> -> Interessant für den Ausblick später, könnte die Messung in unter kombinierten Fehlausrichtungen sein. Wenn es zeitlich ein zu richten ist, dann nach Möglichkeit diese Messungen mit einbeziehen.
+* **WICHTIG: Nach jeder Messung Plot speichern, entsprechend benennen und exportieren, um so Unsicherheiten und somit doppelt und dreifaches Messen zu verhindern!!!**
+
 ***
 **Grundlage**
 * Parameter der CNC-Maschine feststellen, für die der Magnet bestmöglich über dem Magneten positioniert ist.
@@ -10,9 +15,9 @@
 > Die Position des Goniometertisches darf danach nicht mehr verändert werden, sonst neue Parameter für die CNC-Maschine.
 > Schrauben müssen fest sein.
 ***
-**Zunächst Messungen mit Abweichungen in einer Richtung.**
-* In xy-Ebene jeweils in beide Richtungen durch Messungen den Maximalen Messbereich erarbeiten.
-> Winkel des Gonoimetertisches auf null Grad einstellen, Sperre auf Rückseite fest schrauben.
+
+**Messung in xy-Ebene**
+* Winkel des Gonoimetertisches auf null Grad einstellen, Sperre auf Rückseite fest schrauben.
 * Messung starten
 > Von Nullpunkt aus in x-Richtung verfahren, bis kein Signal mehr gemessen wird, oder Signal unplausibel.
 * Messung stoppen
@@ -22,6 +27,7 @@
 * Messung stoppen
 > Fräsmotor auf Nullpunkt zurück fahren.
 ***
+
 **Messung in z-Richtung**
 * Fräsmotor auf Nullpunkt fahren.
 * Messung starten
@@ -32,6 +38,7 @@
 * Messung stoppen
 * vorläufig eine höhe des Magneten über dem Sensor definieren, für spätere Messungen.
 ***
+
 **Messungen unter Variation des Anstellbereiches**
 * Sperre Goniometertisch hinten lösen.
 * feststellen, um wie viele Schritte der Fräsmotor für jeden Winkel verfahren werden muss, damit der Magnet immer optimal über dem Sensor ist.
