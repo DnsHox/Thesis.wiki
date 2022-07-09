@@ -9,8 +9,11 @@ Zunächst Messungen mit Abweichungen in einer Richtung.
 > Winkel des Gonoimetertisches auf null Grad einstellen, Sperre auf Rückseite fest schrauben.
 * Messung starten
 > Von Nullpunkt aus in x-Richtung verfahren, bis kein Signal mehr gemessen wird, oder Signal unplausibel.
+* Messung stoppen
 > Fräsmotor auf Nullpunkt zurück fahren.
+* Messung starten
 > Von Nullpunkt aus in y-Richtung verfahren, bis kein Signal mehr gemessen wird, oder Signal unplausibel.
+* Messung stoppen
 > Fräsmotor auf Nullpunkt zurück fahren.
 
 * In z-Richtung innerhalb der Möglichkeiten des Versuchsaufbaus einen Abstand feststellen, in dem noch ein Signal messbar ist.
