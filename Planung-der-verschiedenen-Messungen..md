@@ -5,10 +5,14 @@ Parameter der CNC-Maschine feststellen, für die der Magnet bestmöglich über d
 > Schrauben müssen fest sein.
 
 Zunächst Messungen mit Abweichungen in einer Richtung.
-* Jeweils in xy-Ebene durch Messungen den Maximalen Messbereich erarbeiten.
+* In xy-Ebene jeweils in beide Richtungen durch Messungen den Maximalen Messbereich erarbeiten.
 > Winkel des Gonoimetertisches auf null Grad einstellen, Sperre auf Rückseite fest schrauben.
 * Messung starten
-> Von Nullpunkt aus in 
+> Von Nullpunkt aus in x-Richtung verfahren, bis kein Signal mehr gemessen wird, oder Signal unplausibel.
+> Fräsmotor auf Nullpunkt zurück fahren.
+> Von Nullpunkt aus in y-Richtung verfahren, bis kein Signal mehr gemessen wird, oder Signal unplausibel.
+> Fräsmotor auf Nullpunkt zurück fahren.
+
 * In z-Richtung innerhalb der Möglichkeiten des Versuchsaufbaus einen Abstand feststellen, in dem noch ein Signal messbar ist.
 
 
