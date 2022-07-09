@@ -1,4 +1,4 @@
-**Zu den Messungen**
+## **Zu den Messungen**
 * Zunächst alle Messungen, als statische Messungen (Fräsmotor dreht nicht)
 * Anschließend dynamische Messungen (Fräsmotor dreht) in festgestelltem Messbereich.
 > Fragen, wie hoch die mindestdrehzahl bei _"normalem"_ Bremsvorgang ist. Als Richtwert für Mindestdrehzahl des Fräsmotors. Bei Messungen von dieser Mindestdrehzahl in 500er Schritten auf 6000 min^-1 gehen (Maximaldrehzahl des Aktuators). Wenn das zeitlich zu aufwendig ist, in 1000er Schritten. **WICHTIG: Jeweils Messungen der Positionsabweichungen mit den verschieden Drehzahlen direkt abarbeiten, also zuerst xy-Ebene mit allen Drehzahlen, dann z-Richtung, dann Anstellbereich. Das ganze, um nicht unnötig Zeit zu verlieren.**
@@ -8,7 +8,7 @@
 * **WICHTIG: Nach jeder Messung Plot speichern, entsprechend benennen und exportieren, um so Unsicherheiten und somit doppelt und dreifaches Messen zu verhindern!!!**
 
 ***
-**Grundlagen**
+## **Grundlagen**
 * Parameter der CNC-Maschine feststellen, für die der Magnet bestmöglich über dem Magneten positioniert ist.
 * Als Nullpunkt zu definieren
 * Parameter sichern, damit diese direkt angefahren werden kann.
@@ -16,7 +16,7 @@
 > Schrauben müssen fest sein.
 ***
 
-**Messung in xy-Ebene**
+## **Messung in xy-Ebene**
 * Winkel des Gonoimetertisches auf null Grad einstellen, Sperre auf Rückseite fest schrauben.
 * Messung starten
 > Von Nullpunkt aus in x-Richtung verfahren, bis kein Signal mehr gemessen wird, oder Signal unplausibel.
@@ -28,7 +28,7 @@
 > Fräsmotor auf Nullpunkt zurück fahren.
 ***
 
-**Messung in z-Richtung**
+## **Messung in z-Richtung**
 * Fräsmotor auf Nullpunkt fahren.
 * Messung starten
 > innerhalb der Möglichkeiten des Versuchsaufbaus einen Abstand feststellen, in dem noch ein Signal messbar ist.
@@ -39,7 +39,7 @@
 * vorläufig eine höhe des Magneten über dem Sensor definieren, für spätere Messungen.
 ***
 
-**Messungen unter Variation des Anstellbereiches**
+## **Messungen unter Variation des Anstellbereiches**
 * Sperre Goniometertisch hinten lösen.
 * feststellen, um wie viele Schritte der Fräsmotor für jeden Winkel verfahren werden muss, damit der Magnet immer optimal über dem Sensor ist.
 * Messung starten
