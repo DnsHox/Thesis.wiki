@@ -8,7 +8,7 @@
 * **WICHTIG: Nach jeder Messung Plot speichern, entsprechend benennen und exportieren, um so Unsicherheiten und somit doppelt und dreifaches Messen zu verhindern!!!**
 
 ***
-**Grundlage**
+**Grundlagen**
 * Parameter der CNC-Maschine feststellen, für die der Magnet bestmöglich über dem Magneten positioniert ist.
 * Als Nullpunkt zu definieren
 * Parameter sichern, damit diese direkt angefahren werden kann.
