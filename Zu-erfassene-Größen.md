@@ -1,3 +1,0 @@
-* Position
-* Winkel
-* Gauss Wert
