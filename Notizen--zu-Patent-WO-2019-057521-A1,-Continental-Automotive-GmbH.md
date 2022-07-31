@@ -14,4 +14,4 @@
 * Offsetfehler
 * Versatzfehler, wenn Sensor nicht zentriert an Rotor angebracht (entspräche mindestens Abweichung in xy-Ebene)
 * Vor allem werden Strom/Versatzfehler berücksichtigt
-> Es wird ein Feher 
+> Strom/Versatzfehler wird geschätzt. Anhand dessen wird zu erwartende Rotorlage, anhand des Winkelsignals berechnet.
