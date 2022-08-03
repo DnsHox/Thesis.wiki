@@ -7,7 +7,7 @@
 
 ## Ansatz
 * Drehzahlabhängiger Filter?
-> Stärkerer Filter dämpft Schwingungen mehr.
+> Stärkerer Filter dämpft Schwingungen stärker.
 * Warum wird mit steigender Drehzahl weniger Drehzahl im Controldesk angezeigt?
 
 
