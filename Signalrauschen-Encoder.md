@@ -5,5 +5,10 @@
 > Bei Erhöhung der Drehzahl auch hier extremer Ausschlag und es wird eine geringere Drehzahl Angezeigt. Vielleicht kommt der Encoder nicht hinterher?
 * Rauschen sieht bei 2000 U/min aus, wie Oberwellen (Warum?)
 
+## Ansatz
+* Drehzahlabhängiger Filter?
+> Stärkerer Filter dämpft Schwingungen mehr.
+* Warum wird mit steigender Drehzahl weniger Drehzahl im Controldesk angezeigt?
+
 
  
