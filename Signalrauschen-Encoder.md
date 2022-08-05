@@ -8,7 +8,7 @@
 ## Datenblatt
 * Slew rate funktioniert bei Abtastrate von 1 us laut Datenblatt nicht zuverlässig. Abhilfe: mit dem Programmerkit das "Enable slew rate Limit" setzen und die zeit auf 250 ns festlegen. 
 * Weiterhin stärkere Ausschläge als bei repräsentativem Sensor. -> wahrscheinlich Matlab, ansonsten im Zweifel nochmal Sensor mit Programmer Kit verbinden. 
-> Dann muss der Sensor allerdings neu verlötet werden.
+> Dann muss der Sensor allerdings neu verlötet werden, würde etwas länger dauern.
 
 ## Ansatz
 * Drehzahlabhängiger Filter?
