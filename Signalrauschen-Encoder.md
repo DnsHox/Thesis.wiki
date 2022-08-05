@@ -5,6 +5,11 @@
 > Bei Erhöhung der Drehzahl auch hier extremer Ausschlag und es wird eine geringere Drehzahl Angezeigt. Vielleicht kommt der Encoder nicht hinterher?
 * Rauschen sieht bei 2000 U/min aus, wie Oberwellen (Warum?)
 
+## Datenblatt
+* Slew rate funktioniert bei Abtastrate von 1 us laut Datenblatt nicht zuverlässig. Abhilfe: mit dem Programmerkit das "Enable slew rate Limit" setzen und die zeit auf 250 ns festlegen. 
+* Weiterhin stärkere Ausschläge als bei repräsentativem Sensor. -> wahrscheinlich Matlab, ansonsten im Zweifel nochmal Sensor mit Programmer Kit verbinden. 
+> Dann muss der Sensor allerdings neu verlötet werden.
+
 ## Ansatz
 * Drehzahlabhängiger Filter?
 > Stärkerer Filter dämpft Schwingungen stärker.
