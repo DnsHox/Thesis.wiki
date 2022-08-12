@@ -1,1 +1,1 @@
-## mit <movmedian(Data, 3)> bekommt man teilweise keine Peaks gefiltert. Wenn man stattdessem mit <movmedian(Data, 3)> arbeitet, gehen teils Informationen verloren. Dann wird der Fehler kleiner angezeigt, als berechnet. 
+mit <movmedian(Data, 3)> bekommt man teilweise keine Peaks gefiltert. Wenn man stattdessem mit <movmedian(Data, 3)> arbeitet, gehen teils Informationen verloren. Dann wird der Fehler kleiner angezeigt, als berechnet. 
