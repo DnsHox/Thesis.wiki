@@ -10,10 +10,11 @@
 * Weiterhin stärkere Ausschläge als bei repräsentativem Sensor. -> wahrscheinlich Matlab, ansonsten im Zweifel nochmal Sensor mit Programmer Kit verbinden. 
 > Dann muss der Sensor allerdings neu verlötet werden, würde etwas länger dauern.
 
-## Ansatz
-* Drehzahlabhängiger Filter?
-> Stärkerer Filter dämpft Schwingungen stärker.
-* Warum wird mit steigender Drehzahl weniger Drehzahl im Controldesk angezeigt?
-
+# Lösung
+* Drehzahlmessung unter Verwendung von Timestamped velocity
+* Signal des Refernzsensors ist mit Schwingung überlagert.
+> Die Schwingungen treten auf, weil das Wellenende, auf dem der Magnet aufliegt, nicht planar ist. Folglich erfährt der Sensor durch die Positionierung unterschiedliche Flussdichten. Amplituden der Schwingungen steigen mit der Drehzahl und sind stark abhängig von der Positionierung von Magnet und Referenzsensor.
+* Das Signal des repräsentativen Sensors ist eher ein rauschen. 
+> Gründe für dieses rauschen können das leicht exzentrische Drehen des Magneten, sowie Toleranzen im Hallelement sein.
 
  
