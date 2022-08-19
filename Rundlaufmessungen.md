@@ -5,5 +5,5 @@ Die Welle, an der der Magnet montiert ist, ist viel länger, ist viel länger al
 > Welle kürzen und Effekt auf Rundlauf beobachten.
 
 ## Ansatz 2
-Nach dem einspannen der gekürzten Welle rotiert der Magnet weiterhin exzentrisch. Deshalb soll der Rundlauf angeschaut werden. Dazu werden eine Digitale Messuhr und ein entsprechender Halter verwendet. 
+Nach dem einspannen der gekürzten Welle rotiert der Magnet weiterhin exzentrisch. Deshalb soll der Rundlauf angeschaut werden. Dazu werden eine Digitale Messuhr und ein entsprechender Halter verwendet. Die Konstruktion des Magnethalters kann nicht verändert werden.
 > gemessen werden soll der Rundlauf von der Welle und dem Halter des Magneten.
