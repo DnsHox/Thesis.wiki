@@ -1,6 +1,7 @@
 Erstes Kapitel heißt Einleitung 
 > Einführung etc.
->  in Einleitung sollte die Aufgabenstellung grob stehen, Systemübersicht, so weit nötig.
+
+> in Einleitung sollte die Aufgabenstellung grob stehen, Systemübersicht, so weit nötig.
 
 * Bei jedem neuen Kapitel steht eine kurze Inhaltsangabe.
 
